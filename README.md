@@ -113,6 +113,7 @@ Happy Coding! 🚀
 | [0238-product-of-array-except-self](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0268-missing-number) |
+| [0493-reverse-pairs](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -122,6 +123,7 @@ Happy Coding! 🚀
 | ------- |
 | [0053-maximum-subarray](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0053-maximum-subarray) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0493-reverse-pairs](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0493-reverse-pairs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -173,6 +175,7 @@ Happy Coding! 🚀
 | [0069-sqrtx](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0069-sqrtx) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0268-missing-number) |
+| [0493-reverse-pairs](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -228,4 +231,24 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0022-generate-parentheses) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0493-reverse-pairs) |
+## Segment Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0493-reverse-pairs) |
+## Merge Sort
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0493-reverse-pairs) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
