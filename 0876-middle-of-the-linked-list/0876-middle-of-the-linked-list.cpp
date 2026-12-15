@@ -2,19 +2,18 @@
 class Solution {
 public:
     ListNode* middleNode(ListNode* head) {
-        int len = 0;
-        ListNode* temp = head;
-        while(temp != NULL){
-            temp = temp->next;
-            len++;
-        } 
+       ListNode* slow = head;
+       ListNode* fast = head;
 
-        // SAME Condn..~ Odd no. of Node and Even Node(Second middle node Delete)
-        temp = head; //Bring Back to Head Node.. 
-        for (int i = 1; i<= len/2;i++){
-            temp = temp->next;
-        }
-        return temp;
+        //Case 1:Even Node~ Stopping Cond. =>fast != NULL
+        //Case 2:Odd Node~ Stopping Cond. =>fast->next != NULL
+
+       while(fast != NULL && fast->next != NULL){ //Order is Important BCZ it will cause ERROR.
+            slow = slow->next;                    
+            fast = fast->next->next;                                      
+       }
+       return slow;  //It would be Mid Node Each Case 
+
         
     }
 };
