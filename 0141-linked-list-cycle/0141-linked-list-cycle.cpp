@@ -1,0 +1,29 @@
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     ListNode *next;
+ *     ListNode(int x) : val(x), next(NULL) {}
+ * };
+ */
+class Solution {
+public:
+    bool hasCycle(ListNode *head) {
+         ListNode* slow = head;
+        ListNode* fast = head;
+
+       //Slow ~ Fast Approach...
+
+        //Case 1:Even Node~ Stopping Cond. =>fast != NULL
+        //Case 2:Odd Node~ Stopping Cond. =>fast->next != NULL
+
+       while(fast != NULL && fast->next != NULL){ //Order is Important BCZ it will cause ERROR.
+            slow = slow->next;                    
+            fast = fast->next->next; 
+            if(slow == fast ) return true;                                     
+       }
+      
+       return false;
+        
+    }
+};
