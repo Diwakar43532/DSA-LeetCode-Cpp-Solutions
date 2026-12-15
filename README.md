@@ -142,6 +142,7 @@ Happy Coding! 🚀
 | [0011-container-with-most-water](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0189-rotate-array](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0189-rotate-array) |
 | [0443-string-compression](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0443-string-compression) |
 | [0876-middle-of-the-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0876-middle-of-the-linked-list) |
@@ -169,6 +170,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0242-valid-anagram](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0268-missing-number) |
 ## Binary Search
@@ -261,6 +263,7 @@ Happy Coding! 🚀
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
@@ -268,4 +271,5 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
