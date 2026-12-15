@@ -251,4 +251,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0493-reverse-pairs) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
