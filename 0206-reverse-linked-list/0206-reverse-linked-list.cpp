@@ -11,17 +11,33 @@
 class Solution {
 public:
     ListNode* reverseList(ListNode* head) {
-        ListNode* prev = NULL;
-        ListNode* curr = head;
-        ListNode* fwd = head;
+        //Base Case
+        if(head == NULL or head->next == NULL) return head;  //If empty or single element LL.
 
-        while(curr != NULL){  // Swapping Links of Nodes..
-            fwd = curr->next;
-            curr->next = prev; //Links opposite
-            prev = curr;
-            curr = fwd;
+        ListNode* a = head->next;
+        ListNode* newNode = reverseList(a);
+        //Build Connection remaining part..
+        a->next = head;
+        head->next = NULL;
+        return newNode;
 
-        }
-        return prev;
     }
+
+
+
+
+    // ListNode* reverseList(ListNode* head) {
+    //     ListNode* prev = NULL;
+    //     ListNode* curr = head;
+    //     ListNode* fwd = head;
+
+    //     while(curr != NULL){  // Swapping Links of Nodes..
+    //         fwd = curr->next;
+    //         curr->next = prev; //Links opposite
+    //         prev = curr;
+    //         curr = fwd;
+
+    //     }
+    //     return prev;
+    // }
 };
