@@ -122,6 +122,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0148-sort-list) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0493-reverse-pairs](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0493-reverse-pairs) |
 ## Dynamic Programming
@@ -145,6 +146,7 @@ Happy Coding! 🚀
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0141-linked-list-cycle](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0189-rotate-array) |
 | [0443-string-compression](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0443-string-compression) |
@@ -194,6 +196,7 @@ Happy Coding! 🚀
 ## Sorting
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0268-missing-number) |
 | [0881-boats-to-save-people](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0881-boats-to-save-people) |
@@ -255,6 +258,7 @@ Happy Coding! 🚀
 ## Merge Sort
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0148-sort-list) |
 | [0493-reverse-pairs](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
@@ -274,6 +278,7 @@ Happy Coding! 🚀
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0876-middle-of-the-linked-list) |
