@@ -156,6 +156,7 @@ Happy Coding! 🚀
 | [0881-boats-to-save-people](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0881-boats-to-save-people) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Greedy
 |  |
 | ------- |
@@ -291,6 +292,7 @@ Happy Coding! 🚀
 | [0876-middle-of-the-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -300,4 +302,5 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0234-palindrome-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 <!---LeetCode Topics End-->
