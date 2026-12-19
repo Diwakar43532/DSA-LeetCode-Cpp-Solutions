@@ -232,6 +232,7 @@ Happy Coding! 🚀
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0022-generate-parentheses) |
 | [0242-valid-anagram](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0242-valid-anagram) |
 | [0443-string-compression](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0443-string-compression) |
@@ -256,6 +257,7 @@ Happy Coding! 🚀
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0022-generate-parentheses) |
 ## Binary Indexed Tree
 |  |
@@ -309,6 +311,7 @@ Happy Coding! 🚀
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0682-baseball-game) |
