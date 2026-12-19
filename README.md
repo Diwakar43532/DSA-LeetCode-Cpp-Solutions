@@ -115,6 +115,7 @@ Happy Coding! 🚀
 | [0268-missing-number](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0268-missing-number) |
 | [0493-reverse-pairs](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
+| [0682-baseball-game](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0881-boats-to-save-people](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0881-boats-to-save-people) |
@@ -215,6 +216,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0054-spiral-matrix) |
+| [0682-baseball-game](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0682-baseball-game) |
 ## Timsort
 |  |
 | ------- |
@@ -309,6 +311,7 @@ Happy Coding! 🚀
 | ------- |
 | [0143-reorder-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0234-palindrome-linked-list) |
+| [0682-baseball-game](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0682-baseball-game) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Heap (Priority Queue)
 |  |
