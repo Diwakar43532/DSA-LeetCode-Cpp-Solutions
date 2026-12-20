@@ -114,6 +114,7 @@ Happy Coding! 🚀
 | [0240-search-a-2d-matrix-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0268-missing-number) |
 | [0493-reverse-pairs](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0493-reverse-pairs) |
+| [0503-next-greater-element-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0682-baseball-game](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0704-binary-search) |
@@ -314,6 +315,7 @@ Happy Coding! 🚀
 | [0020-valid-parentheses](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0234-palindrome-linked-list) |
+| [0503-next-greater-element-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0682-baseball-game) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Heap (Priority Queue)
@@ -324,4 +326,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0023-merge-k-sorted-lists) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0503-next-greater-element-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
