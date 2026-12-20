@@ -16,7 +16,7 @@ public:
             //step 2:Mark
             if(st.size()  != 0){
             
-                ans[i]++;
+                ans[i]++; //Very Imp.
             }
                 
             //step 3: Push
