@@ -108,6 +108,7 @@ Happy Coding! 🚀
 | [0053-maximum-subarray](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0054-spiral-matrix) |
 | [0078-subsets](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0078-subsets) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0136-single-number](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0238-product-of-array-except-self) |
@@ -319,6 +320,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0503-next-greater-element-ii) |
@@ -337,7 +339,12 @@ Happy Coding! 🚀
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0503-next-greater-element-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0503-next-greater-element-ii) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/2487-remove-nodes-from-linked-list) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
