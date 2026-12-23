@@ -322,6 +322,7 @@ Happy Coding! 🚀
 | [0020-valid-parentheses](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0682-baseball-game) |
@@ -347,4 +348,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
