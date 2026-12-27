@@ -121,6 +121,7 @@ Happy Coding! 🚀
 | [0704-binary-search](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0881-boats-to-save-people](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0881-boats-to-save-people) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Divide and Conquer
 |  |
@@ -181,6 +182,7 @@ Happy Coding! 🚀
 | [0189-rotate-array](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0509-fibonacci-number) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Hash Table
 |  |
 | ------- |
@@ -220,6 +222,7 @@ Happy Coding! 🚀
 | ------- |
 | [0054-spiral-matrix](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0682-baseball-game) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Timsort
 |  |
 | ------- |
@@ -249,6 +252,7 @@ Happy Coding! 🚀
 | [0206-reverse-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0509-fibonacci-number) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/2487-remove-nodes-from-linked-list) |
 ## Memoization
 |  |
@@ -352,4 +356,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/0155-min-stack) |
+## Queue
+|  |
+| ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Diwakar43532/DSA-LeetCode-Cpp-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
